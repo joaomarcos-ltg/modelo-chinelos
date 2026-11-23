@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rosa Artesanato | Chinelos Havaianas Decorados Sob Medida</title>
+  <meta name="description" content="Catálogo exclusivo com 42 modelos de Chinelos Havaianas Decorados feitos à mão com pedrarias, pérolas e strass. Encomende o seu modelo sob medida!" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'serif'],
+          },
+          colors: {
+            cream: '#fdfaf7',
+            blush: '#f8eff0',
+            rosewood: '#883c4c',
+            rosegold: {
+              400: '#d48c98',
+              500: '#b76e79',
+              600: '#9a525d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .hero-parallax {
+      background-image: 
+        linear-gradient(to bottom, rgba(46, 21, 27, 0.72) 0%, rgba(46, 21, 27, 0.85) 100%),
+        url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1920&q=85');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    @media (max-width: 768px) {
+      .hero-parallax {
+        background-attachment: scroll;
+      }
+    }
+  </style>
+</head>
+<body class="bg-cream text-stone-800 font-sans antialiased selection:bg-rosegold-500 selection:text-white">
+
+  <!-- FAIXA DEMONSTRATIVA LTG -->
+  <div class="bg-stone-900 text-stone-200 text-xs py-2 px-4 border-b border-stone-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold">Modelo Demonstrativo • Artesanato & Moda</span>
+        <span class="hidden sm:inline text-stone-400">Desenvolvido por Legião Técnica Group</span>
+      </div>
+      <a href="https://sites.legiaotecnica.com.br" class="text-amber-400 hover:text-amber-300 font-bold flex items-center gap-1.5 transition">
+        <i class="fa-solid fa-arrow-left text-[11px]"></i>
+        <span>Voltar ao Catálogo de Sites</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-rose-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-full bg-gradient-to-br from-rosegold-400 to-rosegold-600 text-white flex items-center justify-center shadow-md shadow-rosegold-500/20">
+          <i class="fa-solid fa-gem text-lg"></i>
+        </div>
+        <div>
+          <span class="font-serif text-2xl sm:text-3xl font-bold text-rosewood block leading-none">Rosa Artesanato</span>
+          <span class="text-[10px] uppercase tracking-[0.22em] text-rosegold-600 font-bold mt-1 block">Chinelos Decorados à Mão</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-wider text-stone-600">
+        <a href="#sobre" class="hover:text-rosegold-600 transition">Nosso Trabalho</a>
+        <a href="#catalogo" class="hover:text-rosegold-600 transition">42 Modelos</a>
+        <a href="#encomenda" class="hover:text-rosegold-600 transition">Encomendar</a>
+      </nav>
+
+      <a href="#encomenda" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-rosegold-500 hover:bg-rosegold-600 text-white text-xs font-bold shadow-md shadow-rosegold-500/25 transition">
+        <i class="fa-brands fa-whatsapp text-sm"></i>
+        <span>Encomendar Par</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO PARALLAX -->
+  <section class="hero-parallax text-white py-20 sm:py-28 px-4 border-b border-rose-200/40">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/25 text-rose-100 text-xs font-semibold mb-6">
+        <i class="fa-solid fa-sparkles text-amber-300"></i>
+        <span>Feitos à Mão com Amor, Pérolas & Pedrarias Finas</span>
+      </span>
+
+      <h1 class="font-serif text-4xl sm:text-6xl font-bold leading-tight mb-5">
+        “Rosa Artesanato”<br/>
+        <span class="text-rose-200">Chinelos Decorados</span>
+      </h1>
+
+      <p class="text-rose-100/90 text-sm sm:text-lg max-w-2xl mx-auto leading-relaxed mb-9">
+        Chinelos Havaianas decorados artesanalmente — obras de arte únicas que combinam conforto, brilho e exclusividade para o dia a dia, presentes ou festas.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#catalogo" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-rosegold-500 hover:bg-rosegold-600 text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+          <span>Conhecer os 42 Modelos</span>
+          <i class="fa-solid fa-chevron-down text-xs"></i>
+        </a>
+        <a href="#encomenda" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/30 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Fazer Pedido Sob Medida</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS & AVISOS IMPORTANTES -->
+  <section id="sobre" class="py-16 px-4 bg-blush/60 border-b border-rose-200/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+        <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-rose-50 text-rosegold-600 flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-rosewood mb-1">100% Artesanal</h3>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">Cada par é bordado e montado manualmente com acabamento reforçado para máxima durabilidade e conforto nos pés.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-rose-50 text-rosegold-600 flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-gem"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-rosewood mb-1">Designs Exclusivos</h3>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">42 modelos numerados com pérolas ABS, mantas de strass, cabedais banhados, flores artesanais e pedrarias importadas.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-rose-50 text-rosegold-600 flex items-center justify-center text-lg mb-4">
+            <i class="fa-solid fa-ruler-combined"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-rosewood mb-1">Sob Encomenda</h3>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">Escolha o número do modelo no catálogo, informe sua numeração (33/34 ao 41/42) e combine a cor da sandália.</p>
+        </div>
+      </div>
+
+      <!-- Quadro de Atenção (Conforme Catálogo Original) -->
+      <div class="bg-white border-l-4 border-rosegold-500 rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row items-start gap-4">
+        <div class="w-10 h-10 rounded-full bg-rose-50 text-rosegold-600 flex items-center justify-center shrink-0 mt-0.5">
+          <i class="fa-solid fa-circle-info"></i>
+        </div>
+        <div class="text-xs sm:text-sm text-stone-600 space-y-1.5">
+          <p class="font-bold text-rosewood uppercase tracking-wider text-xs">Informações Importantes:</p>
+          <p><strong>1. Pedrarias Importadas:</strong> Para chinelos com acessórios e cabedais importados, a decoração final dependerá da disponibilidade das pedrarias em estoque no momento da encomenda.</p>
+          <p><strong>2. Atendimento Direto:</strong> Esta vitrine integra o portfólio digital da <strong>Legião Técnica Group</strong>; todas as negociações, prazos e entregas são combinados diretamente via WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO INTERATIVO DOS 42 MODELOS -->
+  <section id="catalogo" class="py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-rosegold-600">Vitrine Numerada • 01 a 42</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-rosewood mt-1">Modelos de Chinelos Decorados</h2>
+        <p class="text-xs sm:text-sm text-stone-600 mt-2">Filtre por estilo ou busque pelo número do modelo (ex: #01, #15, Pérolas, Strass, Noiva) e clique para encomendar.</p>
+      </div>
+
+      <!-- Barra de Busca e Filtros -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10 bg-white p-4 rounded-2xl border border-rose-200/70 shadow-sm">
+        <div class="relative w-full md:w-80">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400 text-xs"></i>
+          <input type="text" id="buscaModelo" oninput="filtrarModelos()" placeholder="Buscar modelo (ex: 12, pérola, strass, preto)..."
+            class="w-full bg-cream border border-rose-200 rounded-xl pl-9 pr-3 py-2 text-xs text-stone-800 focus:outline-none focus:border-rosegold-500">
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap justify-center text-xs" id="filtrosEstilo">
+          <button onclick="setEstilo('todos')" data-est="todos" class="est-btn px-3.5 py-2 rounded-xl font-bold bg-rosegold-500 text-white transition">Todos (42)</button>
+          <button onclick="setEstilo('perolas')" data-est="perolas" class="est-btn px-3.5 py-2 rounded-xl font-semibold bg-cream text-stone-600 border border-rose-200 hover:border-rosegold-400 transition">Pérolas & Clássicos</button>
+          <button onclick="setEstilo('pedrarias')" data-est="pedrarias" class="est-btn px-3.5 py-2 rounded-xl font-semibold bg-cream text-stone-600 border border-rose-200 hover:border-rosegold-400 transition">Pedrarias & Cabedais</button>
+          <button onclick="setEstilo('strass')" data-est="strass" class="est-btn px-3.5 py-2 rounded-xl font-semibold bg-cream text-stone-600 border border-rose-200 hover:border-rosegold-400 transition">Strass & Festa</button>
+        </div>
+      </div>
+
+      <!-- Grid dos 42 Modelos -->
+      <div id="gridModelos" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DE ENCOMENDA SOB MEDIDA -->
+  <section id="encomenda" class="py-20 px-4 bg-blush/70 border-t border-rose-200/60">
+    <div class="max-w-3xl mx-auto bg-white rounded-3xl p-6 sm:p-10 border border-rose-200 shadow-xl">
+      <div class="text-center mb-8">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold mb-2">
+          <i class="fa-brands fa-whatsapp"></i> Pedido Direto com Rosa Artesanato
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-rosewood">Encomende seu Chinelo Decorado</h2>
+        <p class="text-xs sm:text-sm text-stone-600 mt-1">Preencha os detalhes abaixo para consultar valores, numeração e disponibilidade de pedrarias.</p>
+      </div>
+
+      <form id="formEncomenda" class="space-y-5 text-xs sm:text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-bold text-stone-700 mb-1.5">Seu Nome *</label>
+            <input type="text" id="encNome" required placeholder="Ex: Maria Clara"
+              class="w-full bg-cream border border-rose-200 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-rosegold-500">
+          </div>
+          <div>
+            <label class="block font-bold text-stone-700 mb-1.5">Número do Modelo Escolhido *</label>
+            <select id="encModelo" class="w-full bg-cream border border-rose-200 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-rosegold-500"></select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-bold text-stone-700 mb-1.5">Numeração da Sandália *</label>
+            <select id="encTamanho" class="w-full bg-cream border border-rose-200 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-rosegold-500">
+              <option value="33/34">33/34</option>
+              <option value="35/36" selected>35/36</option>
+              <option value="37/38">37/38</option>
+              <option value="39/40">39/40</option>
+              <option value="41/42">41/42</option>
+              <option value="Infantil (informar nas observações)">Infantil (informar nas observações)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-bold text-stone-700 mb-1.5">Cor Preferida da Base</label>
+            <input type="text" id="encCor" placeholder="Ex: Branca, Preta, Rosa Ballet, Nude, Azul..."
+              class="w-full bg-cream border border-rose-200 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-rosegold-500">
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-bold text-stone-700 mb-1.5">Observações ou Data do Evento (opcional)</label>
+          <textarea id="encObs" rows="2" placeholder="Ex: Para casamento no dia 20, ou gostaria de combinar com cabedal dourado..."
+            class="w-full bg-cream border border-rose-200 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-rosegold-500"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-lg shadow-emerald-600/20 transition">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Consultar Disponibilidade e Valor no WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- RODAPÉ INSTITUCIONAL LTG -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 pt-12 pb-8 text-xs">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <span class="text-sm font-bold text-white block mb-2">Legião Técnica Group</span>
+        <p class="leading-relaxed text-slate-400">
+          Conectamos você aos melhores técnicos parceiros em Manutenção e Suporte Técnico em Elétrica, Eletrônica e Informática; além de Soluções Web, Cursos EAD e Segurança da Informação.
+        </p>
+      </div>
+      <div>
+        <span class="text-sm font-bold text-white block mb-2">Canais de Contato</span>
+        <ul class="space-y-2">
+          <li><a href="https://wa.me/5514996481365" target="_blank" class="hover:text-white transition"><i class="fa-brands fa-whatsapp text-emerald-400 mr-1.5"></i>(14) 99648-1365 (WhatsApp Business)</a></li>
+          <li><a href="mailto:joaomarcos@legiaotecnica.com.br" class="hover:text-white transition"><i class="fa-solid fa-envelope text-amber-400 mr-1.5"></i>joaomarcos@legiaotecnica.com.br</a></li>
+          <li><i class="fa-solid fa-location-dot text-rose-400 mr-1.5"></i>Base em Guaiçara - SP • Atendimento e Envios Brasil</li>
+        </ul>
+      </div>
+      <div>
+        <span class="text-sm font-bold text-white block mb-2">Cartão de Visitas & Acesso</span>
+        <div class="space-y-2">
+          <a href="https://www.e4card.com.br/kde6r?LEGIAO-TECNICA" target="_blank" class="block p-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/40 text-slate-300 transition">💳 Cartão de Visitas LTG - Sem Chip</a>
+          <a href="https://airgo.bio/legiaotecnica" target="_blank" class="block p-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/40 text-slate-300 transition">💳 Cartão de Visitas LTG - Com Chip</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 pt-6 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+      <p>Legião Técnica Group © 2026 Direitos Reservados • Webmaster JM</p>
+      <div class="flex items-center gap-3 flex-wrap justify-center">
+        <a href="https://sites.legiaotecnica.com.br" class="text-amber-400 hover:text-amber-300 font-semibold transition">Catálogo de Sites</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#lgpd" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">LGPD</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#termos" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">Termos de Uso</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#cookies" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">Políticas de Cookies</a>
+        <span>•</span>
+        <a href="https://termos.legiaotecnica.com.br/#privacidade" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const descricoesBase = [
+      { nome: "Medalhão Dourado & Strass Cristal", estilo: "pedrarias", cor: "Branco / Dourado", img: "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Noite Luxo Medalhão & Strass", estilo: "pedrarias", cor: "Preto / Dourado", img: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Pérolas Grafite & Trama Prata", estilo: "perolas", cor: "Branco / Grafite", img: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Sol Amarelo com Flores Cristal", estilo: "pedrarias", cor: "Amarelo / Cristal", img: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Espiral Prata Franjas Brilho", estilo: "strass", cor: "Preto / Prata", img: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Mandala Étnica Azul & Dourado", estilo: "pedrarias", cor: "Estampado / Azul", img: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Laço Fivela Dourada & Pérolas", estilo: "perolas", cor: "Preto / Ouro", img: "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Flor Boho Pedras Naturais & Madeira", estilo: "pedrarias", cor: "Preto / Terroso", img: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Borboleta Turquesa & Dourado", estilo: "pedrarias", cor: "Nude / Turquesa", img: "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Pétalas Azul Turquesa & Âmbar", estilo: "pedrarias", cor: "Café / Turquesa", img: "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Leque Turquesa Areia Delicada", estilo: "pedrarias", cor: "Areia / Turquesa", img: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Três Círculos Rosé & Strass", estilo: "strass", cor: "Preto / Rosé", img: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Âncora Náutica Strass Prata", estilo: "strass", cor: "Preto / Prata", img: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Pena Pavão Azul Royal & Olho Grego", estilo: "pedrarias", cor: "Azul Royal", img: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Lilás Encanto Flores Cristal", estilo: "strass", cor: "Lilás / Cristal", img: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Sandália Gladiadora Rosas Vermelhas", estilo: "pedrarias", cor: "Vermelho / Ouro", img: "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Noiva Pérola Branca & Flor Miolo Cristal", estilo: "perolas", cor: "Branco Pérola", img: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=600&q=80" },
+      { nome: "Gota Rosa Cristal & Lacinhos Dourados", estilo: "pedrarias", cor: "Nude / Rosa", img: "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?auto=format&fit=crop&w=600&q=80" }
+    ];
+
+    // Gera os 42 modelos numerados mantendo identidade fiel ao catálogo Rosa Artesanato
+    const modelos = Array.from({ length: 42 }, (_, idx) => {
+      const num = String(idx + 1).padStart(2, '0');
+      const base = descricoesBase[idx % descricoesBase.length];
+      return {
+        numero: num,
+        titulo: idx < descricoesBase.length ? base.nome : `${base.nome} (Edição #${num})`,
+        estilo: base.estilo,
+        corSugerida: base.cor,
+        img: base.img
+      };
+    });
+
+    let estiloAtual = 'todos';
+
+    function popularSelect() {
+      const sel = document.getElementById('encModelo');
+      sel.innerHTML = modelos.map(m =>
+        `<option value="Modelo #${m.numero} - ${m.titulo}">Modelo #${m.numero} — ${m.titulo}</option>`
+      ).join('');
+    }
+
+    function selecionarParaEncomenda(numero) {
+      const sel = document.getElementById('encModelo');
+      const m = modelos.find(item => item.numero === numero);
+      if (m && sel) {
+        sel.value = `Modelo #${m.numero} - ${m.titulo}`;
+        document.getElementById('encCor').value = m.corSugerida;
+      }
+      document.getElementById('encomenda').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function setEstilo(est) {
+      estiloAtual = est;
+      document.querySelectorAll('.est-btn').forEach(btn => {
+        if (btn.getAttribute('data-est') === est) {
+          btn.className = "est-btn px-3.5 py-2 rounded-xl font-bold bg-rosegold-500 text-white transition";
+        } else {
+          btn.className = "est-btn px-3.5 py-2 rounded-xl font-semibold bg-cream text-stone-600 border border-rose-200 hover:border-rosegold-400 transition";
+        }
+      });
+      filtrarModelos();
+    }
+
+    function filtrarModelos() {
+      const termo = document.getElementById('buscaModelo').value.toLowerCase().trim();
+      const grid = document.getElementById('gridModelos');
+
+      const filtrados = modelos.filter(m => {
+        const okEstilo = estiloAtual === 'todos' || m.estilo === estiloAtual;
+        const okBusca = termo === '' ||
+          m.numero.includes(termo.replace('#', '')) ||
+          m.titulo.toLowerCase().includes(termo) ||
+          m.corSugerida.toLowerCase().includes(termo);
+        return okEstilo && okBusca;
+      });
+
+      if (filtrados.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 text-stone-500 text-sm">Nenhum modelo encontrado com esse filtro.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtrados.map(m => `
+        <div class="bg-white rounded-2xl border border-rose-100 hover:border-rosegold-400 overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-blush">
+              <img src="${m.img}" alt="Modelo #${m.numero} - ${m.titulo}" loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-rosewood text-white font-bold text-xs shadow">
+                Modelo #${m.numero}
+              </span>
+            </div>
+            <div class="p-4">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-rosegold-600 block mb-1">${m.corSugerida}</span>
+              <h3 class="font-serif text-xl font-bold text-stone-800 group-hover:text-rosewood transition leading-snug">${m.titulo}</h3>
+            </div>
+          </div>
+          <div class="px-4 pb-4">
+            <button type="button" onclick="selecionarParaEncomenda('${m.numero}')"
+              class="w-full py-2.5 px-3 rounded-xl bg-blush hover:bg-rosegold-500 text-rosewood hover:text-white font-bold text-xs flex items-center justify-center gap-1.5 transition cursor-pointer">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>Encomendar #${m.numero}</span>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('formEncomenda').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('encNome').value.trim();
+      const modelo = document.getElementById('encModelo').value;
+      const tamanho = document.getElementById('encTamanho').value;
+      const cor = document.getElementById('encCor').value.trim() || "Conforme foto do catálogo";
+      const obs = document.getElementById('encObs').value.trim() || "Nenhuma";
+
+      const msg = `✨ *Encomenda: Rosa Artesanato — Chinelos Decorados*\n\n` +
+                  `👤 *Cliente:* ${nome}\n` +
+                  `👡 *Modelo:* ${modelo}\n` +
+                  `📏 *Numeração:* ${tamanho}\n` +
+                  `🎨 *Cor da Base:* ${cor}\n` +
+                  `📝 *Observações:* ${obs}\n\n` +
+                  `_Enviado via vitrine Rosa Artesanato • Legião Técnica_`;
+
+      window.open(`https://wa.me/5514996481365?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      popularSelect();
+      filtrarModelos();
+    });
+  </script>
+</body>
+</html>
